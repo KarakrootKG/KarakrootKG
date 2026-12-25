@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👨‍💻 Penetration Tester | AppSec Engineer
 
-<!--
-**KarakrootKG/KarakrootKG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello, my name's Aidar and I'm an **Offensive Cybersecurity Specialist** with **Web Development** skills.
 
-Here are some ideas to get you started:
+### Practical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🐧 Linux Management
+* 🪟 Windows (AD) Management
+* 🦈 Wireshark Traffic Analysis
+* 🗺️ Nmap Network Scanning
+* 🐍 Python Scripting
+* 🐚 Bash Scripting
+* 🕸️ Django Web Development
+* 🛢️ Database (PostgreSQL, MySQL) Management
+
+### Theoretical Knowledge
+
+* 🔒 CIA Triad
+* 🔓 DAD Triad
+* 📶 Bell–LaPadula Security Model & Defense-In-Depth
+* 📑 GDPR
+* 🌐 Network & Protocols
+* 🐞 OWASP Top 10
