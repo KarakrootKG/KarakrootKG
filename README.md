@@ -18,6 +18,9 @@ Hello, my name's Aidar and I'm an **Offensive Cybersecurity Specialist** with **
 * 🔒 CIA Triad
 * 🔓 DAD Triad
 * 📶 Bell–LaPadula Security Model & Defense-In-Depth
+* ⛓️ Cyber Kill Chain
+* ⚔️ MITRE ATT&CK
 * 📑 GDPR
 * 🌐 Network & Protocols
 * 🐞 OWASP Top 10
+
